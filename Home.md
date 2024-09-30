@@ -2,6 +2,8 @@
 
 This project is open to everyone and designed to induce cybersickness in a controlled manner for research purposes, with a touch of fun for users [(Video)](https://youtu.be/rRE3vSwYYjc).
 
+Cybersickness poses a significant barrier to the widespread adoption of VR applications, particularly when virtual movement occurs without corresponding physical movement. While current strategies to mitigate cybersickness exist, none are entirely effective, especially if virtual movement is essential. Further research is needed, requiring controlled cybersickness induction in empirical studies. We introduce Cybersicker, a simulator designed to bridge the gap between high-intensity, proprietary simulators and less engaging alternatives. The simulator provides controlled translational and rotational vection while encouraging user participation.
+
 ### Usage
 
 Feel free to use and modify it as you see fit. We encourage you to [reach out](https://sites.google.com/view/danielzielasko/home) for collaboration or assistance configuring or adapting the project to meet your specific needs.
