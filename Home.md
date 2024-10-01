@@ -45,3 +45,10 @@ The following external assets are used in the project and are **excluded** from 
   Licensed under the [Standard Unity Asset Store EULA](https://unity.com/de/legal/as-terms)
 - **[Textures FREE](https://assetstore.unity.com/packages/2d/textures-materials/textures-free-122421)** by ALP  
   Licensed under the [Standard Unity Asset Store EULA](https://unity.com/de/legal/as-terms)
+
+### Out-of-the-Box Instructions
+
+For the two Scenes, Demo and Study the controls are as follows:
+
+- Demo: Use any controller's primary button to start and increase speed. Use the primary trigger to stop all rotations.
+- Study: The Study is currently configured to run for 8 minutes and increase speed automatically. The study starts with Numpad's + and stops with Space.
